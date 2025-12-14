@@ -1,0 +1,47 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+
+# local settings
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/*
+!.streamlit/config.toml
+# Exceptions for secrets but we shouldn't have them here yet
+.streamlit/secrets.toml
+
+# Data - Ignore uploaded/processed data but keep folder structure
+data/uploads/*
+!data/uploads/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/audit/*
+!data/audit/.gitkeep
+data/demo/*
+!data/demo/.gitkeep
+
+# Mac
+.DS_Store
